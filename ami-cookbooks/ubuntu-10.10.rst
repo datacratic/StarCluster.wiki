@@ -94,7 +94,7 @@ Configure Sun Grid Engine
         ln -s /opt/sge6-fresh/lib/lx24-{x86|amd64}/libdrmaa.so.1.0 /usr/lib{64}/libdrmaa.so.1.0
         ln -s /usr/lib{64}/libdrmaa.so.1.0 /usr/lib{64}/libdrmaa.so
 
- 6. Test that the following commands complete without error::
+ 5. Test that the following commands complete without error::
 
         python -c "import DRMAA"
         python -c "import drmaa"
