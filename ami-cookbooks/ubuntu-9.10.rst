@@ -238,9 +238,9 @@ Install Scipy/Numpy from source
         python setup.py config
 
 4. Copy the **SMCFLAGS** from the **ATLAS VERSION** output and export
-**CFLAGS** to be the same as **SMCFLAGS**
+   **CFLAGS** to be the same as **SMCFLAGS**
 5. Copy the **F77FLAGS** from the **ATLAS VERSION** output and export
-**F77FLAGS** to be the same
+   **F77FLAGS** to be the same
 6. Install numpy::
 
         python setup.py install
