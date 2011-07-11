@@ -67,12 +67,12 @@ Numpy and Scipy
    `Installing Scipy on Linux`_ guide.
 2. Install lapack and atlas::
 
-        $ yum install blas-devel lapack-devel atlas-devel</pre></code>
+        $ yum install blas-devel lapack-devel atlas-devel
 3. Install FFTW and UMFPACK using exactly the same instructions as in the [[
    Ubuntu  9.10 AMI Cookbook | ubuntu-9.10 ]]
 4. Download NumPy and SciPy source files and do the usual::
 
-        python setup.py install 
+        python setup.py install
 5. Then run python nosetests in both the NumPy and SciPy source directories and
    make sure all finishes OK
 
