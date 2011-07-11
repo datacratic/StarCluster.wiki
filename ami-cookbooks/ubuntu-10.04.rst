@@ -148,7 +148,7 @@ Install lapack/atlas from source
 1. Checkout npinto-toolbox::
 
         cd /usr/local/src
-        git clone git://github.com/npinto/npinto-toolbox
+        git clone git://github.com/jtriley/npinto-toolbox
         cd npinto-toolbox
 
 2. Run the ATLAS installer::
