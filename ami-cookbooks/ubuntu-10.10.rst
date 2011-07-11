@@ -2,7 +2,7 @@
 StarCluster AMI Cookbook Ubuntu 10.10
 #####################################
 Below are pseudo-instructions for creating the latest StarCluster AMI (Ubuntu
-10.04 Lucid) from scratch:
+10.10 Maverick) from scratch:
 
 .. note::
         You should be root when executing any command in this guide
@@ -10,7 +10,7 @@ Below are pseudo-instructions for creating the latest StarCluster AMI (Ubuntu
 *******************************
 Launch AMI and Install Packages
 *******************************
-1. Launch an alestic ubuntu AMI (x86: ami-2d4aa444, amd64: ami-fd4aa494)
+1. Launch an alestic ubuntu AMI (x86: ami-a6f504cf, amd64: ami-08f40561)
 2. Login via ssh as the ubuntu user and use "sudo -i" to switch to root
 3. Edit /etc/apt/sources.list, add multiverse to the end of all lines
 4. Update the packages to the latest versions::
@@ -43,15 +43,17 @@ Launch AMI and Install Packages
 9. Install and configure the base dependencies::
 
         apt-get install python-dev git-core vim mercurial subversion cvs encfs \
-        ipython openmpi-bin libopenmpi-dev nfs-kernel-server python-django keychain \
-        screen tmux zsh ksh csh tcsh python-pip python-setuptools python-virtualenv \
-        python-imaging python-boto unzip rar unace build-essential gfortran \
-        ec2-api-tools ec2-ami-tools mysql-server mysql-client apache2 \
-        libapache2-mod-wsgi sysv-rc-conf pssh emacs cython irssi python-distutils-extra \
-        python-profiler htop vim-scripts python-ctypes
+        openmpi-bin libopenmpi-dev nfs-kernel-server python-django keychain \
+        screen tmux zsh ksh csh tcsh python-pip python-setuptools \
+        python-virtualenv python-imaging python-boto unzip rar unace \
+        build-essential gfortran ec2-api-tools ec2-ami-tools mysql-server \
+        mysql-client apache2 libapache2-mod-wsgi sysv-rc-conf pssh emacs cython \
+        irssi python-distutils-extra python-profiler htop vim-scripts \
+        python-ctypes
 
-10. Install latest nose::
+10. Install latest ipython and nose::
 
+        pip install ipython
         pip install nose
 
 ********************
@@ -61,8 +63,10 @@ The alestic AMI's have been configured to disable root logins. Follow the
 commands below to undo this behavior:
 
 1. Edit /etc/cloud/cloud.cfg and set **disable_root: 0**
-2. Edit /root/.ssh/authorized_keys and remove prefix commands from pubkey entry
-3. Edit /usr/bin/cloud-init, go to line 67 and change 'once-per-instance' to 'always', save and exit
+2. Edit /root/.ssh/authorized_keys and remove prefix (everything before
+   *ssh-rsa-....*) commands from pubkey entry
+3. Edit /usr/bin/cloud-init, go to line 86 and change 'once-per-instance' to
+   'always', save and exit
 
 **********************************
 Configure MOTD and Bash Completion
@@ -81,12 +85,15 @@ the command below to ensure this exists::
 *************************
 Configure Sun Grid Engine
 *************************
-1. Unpack SGE 6u5 distribution files and move to /opt/sge6-fresh
-2. Unpack python-drmaa (0.2) to /opt, set **SGE6_ROOT='/opt/sge6-fresh'** in setup.py and run::
+1. Launch one of the 32bit or 64bit StarCluster AMI's and copy /opt/sge6-fresh
+   to /opt/sge6-fresh on your new *image host*.
+2. Unpack python-drmaa (0.2) to /opt, set **SGE6_ROOT='/opt/sge6-fresh'** in
+   setup.py and run::
 
         python setup.py install
 
-3. Unpack python-drmaa (0.4b3) to /opt and run the following command inside the source folder::
+3. Unpack python-drmaa (0.4b3) to /opt and run the following command inside the
+   source folder::
 
         python setup.py install
 
