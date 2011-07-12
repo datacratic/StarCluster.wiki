@@ -2,9 +2,13 @@
 StarCluster Wiki
 ################
 
-Welcome to the StarCluster wiki!
+Welcome to StarCluster's wiki!
 
-AMI Cookbooks:
+To contribute new guides, cookbooks, etc. to the wiki please `sign up for
+github`_. After logging in you should be able to edit existing pages and add new
+pages as needed simply by browsing this wiki.
+
+**AMI Cookbooks:**
 
 * [[ Ubuntu 10.10 | ubuntu-10.10 ]]
 * [[ Ubuntu 10.04 | ubuntu-10.04 ]]
@@ -13,3 +17,5 @@ AMI Cookbooks:
 * [[ CentOS  5.4 (cluster compute) | centos-5.4-cluster-compute ]]
 
 For documentation and stable downloads visit the `StarCluster Homepage <http://web.mit.edu/starcluster>`_
+
+.. _sign up for github: https://github.com/signup/free
