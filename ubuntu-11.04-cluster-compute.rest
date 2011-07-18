@@ -206,7 +206,7 @@ First we need to make an AMI of the current instance (i-bd2fdedc below) ::
   >>> create_image took 6.982 mins
   >>> Your new AMI id is: ami-af11d5c6
 
-Now let's check if it actually works. Add a new cluster configuration using the newly created AMI in `~/.starcluster/config`, for example the following lines::
+Now let's check if it actually works. Add a new cluster configuration using the newly created AMI in ``~/.starcluster/config``, for example the following lines::
 
   [cluster computecluster]
   # change this to the name of one of the keypair sections defined above
