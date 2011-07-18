@@ -15,6 +15,7 @@ pages as needed simply by browsing this wiki.
 * [[ Ubuntu  9.10 | ubuntu-9.10 ]]
 * [[ CentOS  5.4  | centos-5.4 ]]
 * [[ CentOS  5.4 (cluster compute) | centos-5.4-cluster-compute ]]
+* [[ Ubuntu 11.04 (cluster compute) | ubuntu-11.04-cluster-compute ]] Unofficial notes
 
 For documentation and stable downloads visit the `StarCluster Homepage <http://web.mit.edu/starcluster>`_
 
