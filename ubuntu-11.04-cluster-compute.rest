@@ -1,6 +1,6 @@
-==========================
-Custom Compute Cluster AMI
-==========================
+================================
+Ubuntu 11.04 Compute Cluster AMI
+================================
 
 As of 2011-07-18, no Ubuntu based public AMI is available to use with StarCluster on cluster compute instances. This should change soon (see issue #31). Here are my notes at setting up such an AMI based on Ubuntu 11.04 to use with StarCluster 0.92rc2. I have **not** made any attempt at getting it working with the cluster GPU instances.
 
