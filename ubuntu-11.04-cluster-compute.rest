@@ -37,8 +37,7 @@ Log in
 ======
 Log in as ubuntu user then switch to root::
 
-  user@localhost:~$ ssh -i ~/.ssh/myssh_certificate.pem ubuntu@ec2-....compute-1.amazonaws.com
-
+  user@localhost:~$ starcluster sshinstance -u ubuntu i-bd2fdedc
   ubuntu@ip-...:~# sudo -i
   root@ip-...:~#
 
