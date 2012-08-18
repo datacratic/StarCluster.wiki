@@ -82,6 +82,10 @@ the command below to ensure this exists::
 
         ln -s /etc/init.d/nfs-kernel-server /etc/init.d/nfs
 
+StarCluster configures /etc/exports and then issues the server start command, so if the server is already running it will not restart. Therefore it must not be started automatically::
+
+        sudo update-rc.d -f nfs-kernel-server remove
+
 *************************
 Configure Sun Grid Engine
 *************************
