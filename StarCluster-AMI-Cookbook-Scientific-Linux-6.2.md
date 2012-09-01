@@ -32,6 +32,7 @@ $ starcluster sshmaster imagehost
 # rpm -Uhv /root/rpmbuild/RPMS/x86_64/openmpi-1.5.4-1.el6.x86_64.rpm /root/rpmbuild/RPMS/x86_64/openmpi-devel-1.5.4-1.el6.x86_64.rpm
 # echo "exclude=openmpi*" >> /etc/yum.conf
 # . /etc/profile.d/modules.sh
+# module load openmpi-x86_64
 # ompi_info | grep -i grid
                  MCA ras: gridengine (MCA v2.0, API v2.0, Component v1.5.4)
 # echo "module load openmpi-x86_64" >> /etc/profile.d/zzlocal.sh
